@@ -1,13 +1,13 @@
 # https://projecteuler.net/problem=11
 
 # In the 20x20 grid below, four numbers along a diagonal line have been marked in red.
-# [grid_011.txt]
+# [011_grid.txt]
 # The product of these numbers is 26x63x78x14 = 1788696.
 # What is the greatest product of four adjacent numbers in the same direction (up, down, left, right, or diagonally) in the 20x20 grid?
 
 grid = []
 
-with open("grid_011.txt") as f:
+with open("011_grid.txt") as f:
     for line in f:
         row = []
         for number in line.split():   
