@@ -15,6 +15,14 @@ Each file is standalone and prints its answer.
 
 ### Solutions
 
+Some problems have more than one version, because the first idea that works is rarely the best one:
+
+- **naive**: the most obvious approach. Correct, but slow. For problem 5 it only goes up to 10, since 20 would take thousands of years, and for problem 12 it stops at 100 divisors instead of 500.
+- **brute force**: still tries everything, but with enough common sense to actually finish.
+- **fast**, **lcm**, **sieve**: a smarter idea that skips most of the work.
+
+For problem 7, **for loop** and **while loop** are two ways of writing the same search.
+
 | Problem | Topic |
 |---|---|
 | [0](project-euler/problem_000.py) | Registration (sum of odd squares) |
