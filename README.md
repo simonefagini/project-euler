@@ -1,15 +1,19 @@
-# Project Euler
+# Python Studies
 
-Didactic exercises from [Project Euler](https://projecteuler.net) and my bad implementation of the solutions (python3).
+Didactic exercises in python3.
 
-## Usage
+## Project Euler
+
+Exercises from [Project Euler](https://projecteuler.net) and my bad implementation of the solutions, in [project-euler/](project-euler/).
+
+### Usage
 
     cd project-euler
     python3 problem_001.py
 
 Each file is standalone and prints its answer.
 
-## Solutions
+### Solutions
 
 | Problem | Topic |
 |---|---|
@@ -21,6 +25,13 @@ Each file is standalone and prints its answer.
 | 5 | [Smallest multiple](https://projecteuler.net/problem=5): [lcm](project-euler/problem_005.py), [brute force](project-euler/problem_005_brute-force.py), [naive](project-euler/problem_005_naive.py) |
 | [6](project-euler/problem_006.py) | [Sum square difference](https://projecteuler.net/problem=6) |
 | 7 | [10001st prime](https://projecteuler.net/problem=7): [for loop](project-euler/problem_007_for-loop.py), [while loop](project-euler/problem_007_while-loop.py) |
+| [8](project-euler/problem_008.py) | [Largest product in a series](https://projecteuler.net/problem=8) |
+| [9](project-euler/problem_009.py) | [Special Pythagorean triplet](https://projecteuler.net/problem=9) |
+| 10 | [Summation of primes](https://projecteuler.net/problem=10): [trial division](project-euler/problem_010.py), [sieve](project-euler/problem_010_sieve.py) |
+| [11](project-euler/problem_011.py) | [Largest product in a grid](https://projecteuler.net/problem=11) |
+| 12 | [Highly divisible triangular number](https://projecteuler.net/problem=12): [fast](project-euler/problem_012.py), [naive](project-euler/problem_012_naive.py) |
+| [13](project-euler/problem_013.py) | [Large sum](https://projecteuler.net/problem=13) |
+| 14 | [Longest Collatz sequence](https://projecteuler.net/problem=14): [fast](project-euler/problem_014.py), [brute force](project-euler/problem_014_brute-force.py) |
 
 ## License
 
