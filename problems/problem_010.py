@@ -5,6 +5,7 @@
 
 import math
 
+
 def isPrime(p):
 
 	# Primes start at 2, so this rejects 0, 1 and all negatives
